@@ -1,6 +1,0 @@
-F:\share\projects\util\tool\windows\file_translate_hex_ascii\src\FileTranslateHexAscii\bin\Release\FileTranslateHexAscii.exe
-F:\share\projects\util\tool\windows\file_translate_hex_ascii\src\FileTranslateHexAscii\bin\Release\FileTranslateHexAscii.pdb
-F:\share\projects\util\tool\windows\file_translate_hex_ascii\src\FileTranslateHexAscii\obj\Release\FileTranslateHexAscii.csproj.AssemblyReference.cache
-F:\share\projects\util\tool\windows\file_translate_hex_ascii\src\FileTranslateHexAscii\obj\Release\FileTranslateHexAscii.csproj.CoreCompileInputs.cache
-F:\share\projects\util\tool\windows\file_translate_hex_ascii\src\FileTranslateHexAscii\obj\Release\FileTranslateHexAscii.exe
-F:\share\projects\util\tool\windows\file_translate_hex_ascii\src\FileTranslateHexAscii\obj\Release\FileTranslateHexAscii.pdb
