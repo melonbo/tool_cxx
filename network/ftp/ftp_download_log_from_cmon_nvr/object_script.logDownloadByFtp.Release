@@ -1,0 +1,12 @@
+release/main.o
+release/widget.o
+release/ftplib.o
+release/FtpDownloader.o
+release/ConfigManager.o
+release/FileManager.o
+release/MulticastDiscovery.o
+release/moc_widget.o
+release/moc_FtpDownloader.o
+release/moc_ConfigManager.o
+release/moc_FileManager.o
+release/moc_MulticastDiscovery.o

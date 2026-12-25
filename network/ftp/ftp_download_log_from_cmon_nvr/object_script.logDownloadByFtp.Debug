@@ -1,0 +1,12 @@
+debug/main.o
+debug/widget.o
+debug/ftplib.o
+debug/FtpDownloader.o
+debug/ConfigManager.o
+debug/FileManager.o
+debug/MulticastDiscovery.o
+debug/moc_widget.o
+debug/moc_FtpDownloader.o
+debug/moc_ConfigManager.o
+debug/moc_FileManager.o
+debug/moc_MulticastDiscovery.o
