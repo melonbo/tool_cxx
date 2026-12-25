@@ -1,0 +1,1 @@
+功能：基于 GStreamer `playbin`，播放 HTTP/RTSP 网络流媒体；硬件 Overlay 输出，支持播放暂停、seek 跳转、倍速变速、缓冲处理、流结束重放。
