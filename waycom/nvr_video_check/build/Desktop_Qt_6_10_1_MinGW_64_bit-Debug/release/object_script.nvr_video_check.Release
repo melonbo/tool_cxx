@@ -1,0 +1,11 @@
+release/Channel.o
+release/Client.o
+release/Debug.o
+release/Process.o
+release/Types.o
+release/main.o
+release/mainwindow.o
+release/moc_Channel.o
+release/moc_Client.o
+release/moc_Process.o
+release/moc_mainwindow.o

@@ -1,0 +1,11 @@
+debug/Channel.o
+debug/Client.o
+debug/Debug.o
+debug/Process.o
+debug/Types.o
+debug/main.o
+debug/mainwindow.o
+debug/moc_Channel.o
+debug/moc_Client.o
+debug/moc_Process.o
+debug/moc_mainwindow.o
