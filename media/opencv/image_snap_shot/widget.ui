@@ -1,0 +1,219 @@
+<ui version="4.0">
+ <class>Widget</class>
+ <widget class="QWidget" name="Widget" >
+  <property name="geometry" >
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle" >
+   <string>Image Snap Shot</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout" >
+   <item>
+    <widget class="QFrame" name="frame" >
+     <property name="frameShape" >
+      <enum>QFrame::StyledPanel</enum>
+     </property>
+     <property name="frameShadow" >
+      <enum>QFrame::Sunken</enum>
+     </property>
+     <layout class="QVBoxLayout" name="verticalLayout_2" >
+      <item>
+       <widget class="QLabel" name="label" >
+        <property name="sizePolicy" >
+         <sizepolicy hsizetype="Expanding" vsizetype="Expanding" >
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="alignment" >
+         <set>Qt::AlignCenter</set>
+        </property>
+        <property name="text" >
+         <string>Video Display Area</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QToolBar" name="toolBar" >
+     <property name="movable" >
+      <bool>false</bool>
+     </property>
+     <addaction name="actionOpen_File" />
+     <addaction name="actionOpen_RTSP" />
+     <addaction name="separator" />
+     <addaction name="actionPlay" />
+     <addaction name="actionPause" />
+     <addaction name="actionStop" />
+    </widget>
+   </item>
+   <item>
+    <widget class="QStatusBar" name="statusBar" >
+     <property name="sizePolicy" >
+      <sizepolicy hsizetype="Expanding" vsizetype="Fixed" >
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+    </widget>
+   </item>
+  </layout>
+  <action name="actionOpen_File" >
+   <property name="icon" >
+    <iconset resource="" >
+     <normaloff/>
+    </iconset>
+   </property>
+   <property name="text" >
+    <string>Open File</string>
+   </property>
+   <property name="toolTip" >
+    <string>Open video file</string>
+   </property>
+  </action>
+  <action name="actionOpen_RTSP" >
+   <property name="icon" >
+    <iconset resource="" >
+     <normaloff/>
+    </iconset>
+   </property>
+   <property name="text" >
+    <string>Open RTSP</string>
+   </property>
+   <property name="toolTip" >
+    <string>Open RTSP stream</string>
+   </property>
+  </action>
+  <action name="actionPlay" >
+   <property name="icon" >
+    <iconset resource="" >
+     <normaloff/>
+    </iconset>
+   </property>
+   <property name="text" >
+    <string>Play</string>
+   </property>
+   <property name="toolTip" >
+    <string>Play video</string>
+   </property>
+  </action>
+  <action name="actionPause" >
+   <property name="icon" >
+    <iconset resource="" >
+     <normaloff/>
+    </iconset>
+   </property>
+   <property name="text" >
+    <string>Pause</string>
+   </property>
+   <property name="toolTip" >
+    <string>Pause video</string>
+   </property>
+  </action>
+  <action name="actionStop" >
+   <property name="icon" >
+    <iconset resource="" >
+     <normaloff/>
+    </iconset>
+   </property>
+   <property name="text" >
+    <string>Stop</string>
+   </property>
+   <property name="toolTip" >
+    <string>Stop video</string>
+   </property>
+  </action>
+ </widget>
+ <layoutDefault spacing="6" margin="11" />
+ <pixmapfunction></pixmapfunction>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>actionOpen_File</sender>
+   <signal>triggered()</signal>
+   <receiver>Widget</receiver>
+   <slot>onOpenFile()</slot>
+   <hints>
+    <hint type="sourcelabel" >
+     <x>50</x>
+     <y>20</y>
+    </hint>
+    <hint type="destinationlabel" >
+     <x>50</x>
+     <y>20</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>actionOpen_RTSP</sender>
+   <signal>triggered()</signal>
+   <receiver>Widget</receiver>
+   <slot>onOpenRTSP()</slot>
+   <hints>
+    <hint type="sourcelabel" >
+     <x>150</x>
+     <y>20</y>
+    </hint>
+    <hint type="destinationlabel" >
+     <x>150</x>
+     <y>20</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>actionPlay</sender>
+   <signal>triggered()</signal>
+   <receiver>Widget</receiver>
+   <slot>onPlay()</slot>
+   <hints>
+    <hint type="sourcelabel" >
+     <x>300</x>
+     <y>20</y>
+    </hint>
+    <hint type="destinationlabel" >
+     <x>300</x>
+     <y>20</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>actionPause</sender>
+   <signal>triggered()</signal>
+   <receiver>Widget</receiver>
+   <slot>onPause()</slot>
+   <hints>
+    <hint type="sourcelabel" >
+     <x>350</x>
+     <y>20</y>
+    </hint>
+    <hint type="destinationlabel" >
+     <x>350</x>
+     <y>20</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>actionStop</sender>
+   <signal>triggered()</signal>
+   <receiver>Widget</receiver>
+   <slot>onStop()</slot>
+   <hints>
+    <hint type="sourcelabel" >
+     <x>400</x>
+     <y>20</y>
+    </hint>
+    <hint type="destinationlabel" >
+     <x>400</x>
+     <y>20</y>
+    </hint>
+   </hints>
+  </connection>
+ </connections>
+</ui>
